@@ -21,7 +21,7 @@ a bit of internet nostalgia
 
 ## Screenshot
 
-*(You can add a screenshot here later)*
+
 
 ```md
 ![Screenshot](screenshot.png)
